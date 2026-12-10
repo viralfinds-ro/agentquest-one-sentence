@@ -1,0 +1,23 @@
+{
+  "name": "agentquest-one-sentence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Picks one sentence: the most actionable idea for more AgentQuest badge mints and daily check-ins.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "entry": "node main.ts --out ./out",
+    "start": "node main.ts --out ./out",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "files": [
+    "main.ts",
+    "src",
+    "test",
+    "LICENSE",
+    "README.md"
+  ]
+}
